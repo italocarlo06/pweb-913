@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Formulários</title>
+</head>
+<body>
+    <form>
+      <!--Definindo um fieldset-->  
+      <fieldset>
+        <!--Legenda para o fieldset-->
+        <legend>Configurações da Sua Pizza</legend>
+        
+        <!--Definindo um label para o campo de seleção-->
+        <label for="sabor">Escolha o sabor:</label> 
+        <!--Definindo um campo de seleção-->
+        <select id="sabor" name="sabor">
+           <optgroup label="Sabores Tradicionais">
+            <option value="1">Calabresa</option> 
+            <option value="2">Portuguesa</option>
+            <option value="3">Frango com Catupiry</option>
+            <option value="4">Quatro Queijos</option>
+           </optgroup> 
+           <optgroup label="Sabores Especiais">
+            <option value="5">Lombo Suíno</option> 
+           </optgroup>
+        </select>    
+
+        <br />
+        <!--Definindo um label para o campo de entrada-->
+        <label for="quantidade">Quantidade:</label>
+        <input 
+            type="number" 
+            id="quantidade" 
+            min="1" 
+            max="10"
+            required
+        /> 
+
+        <br />
+        <label for="borda_recheada">Borda Recheada:</label>
+        <input 
+            type="checkbox" 
+            id="borda_recheada" 
+            name="borda_recheada"
+            checked
+        />
+
+        <br /> 
+        <label for="observacoes">Observações:</label>
+        <br />
+        <textarea 
+            id="observacoes" 
+            placeholder="Digite sua obervação aqui"
+            cols="40"
+            rows="10"
+        >
+
+        </textarea>
+
+      </fieldset>  
+      <fieldset>
+        <legend>Dados do Cliente</legend>
+        
+        <label for="nome">Nome Completo:</label>
+        <input id="nome" type="text">
+        <br />
+
+        <label for="email">E-mail:</label>
+        <input id="email" type="email">
+        <br />
+
+        <label for="telefone">Telefone:</label>
+        <input id="telefone" type="tel">
+
+      </fieldset>  
+
+      <button type="submit">Enviar Pedido</button>
+      <button type="reset">Limpar</button>
+    </form>
+</body>
+</html>
